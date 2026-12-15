@@ -21,7 +21,7 @@
 | --- | --- | --- |
 | [🥁 Rhythm Machine](projects/rhythm-machine.md) | 박자를 맞춰 박스를 접고·봉하고·출고하는 3버튼 컨베이어 리듬게임 | PM · 메인 기획 · QA / Game Off 2026 출품, itch.io 공개 |
 | [⏸️ 일시정지!](projects/gamepaused.md) | 시간을 멈추고 다음 점프를 설계하는 등반 게임 | 메인 기획 / 프로토타입 제작 |
-| [🐾 MyLittlePet](projects/mylittlepet.md) | 쓰다듬고 공놀이하며 함께 지내는 가상 강아지 | 강아지 행동·상호작용 제작 / 핵심 기능 구현·시험 |
+| [🐾 MyLittlePet](projects/mylittlepet.md) | 쓰다듬고 공놀이하며 함께 지내는 가상 강아지 | 메인 기획 · AI 행동 · 리깅 · 애니메이션 / 핵심 기능 구현·시험 |
 | [🔦 잔해 속의 숨](projects/breath-in-the-rubble.md) | 매몰된 공간에서 주변 도구를 활용하는 VR 경험 | 1인 기획·제작 / 핵심 상호작용 프로토타입 |
 
 프로젝트 이름을 누르면 제작 내용과 참여 범위를 볼 수 있어요.
